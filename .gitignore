@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# generated index — rebuild with python main.py
+project/storage/
+
+# source document (not committed — add your own PDF to project/data/)
+project/data/
+
+.env
